@@ -7,9 +7,8 @@ It serves as an online resume and a central place to learn more about me and my 
 ---
 
 ## 🚀 Live Demo
-🔗 [View My Portfolio](https://yourusername.github.io/my-portfolio/)
+🔗 [View My Portfolio](https://maharanie24.github.io/MaharaniPortfolio/)
 
-*(Replace with your actual GitHub Pages link once deployed)*
 
 ---
 
