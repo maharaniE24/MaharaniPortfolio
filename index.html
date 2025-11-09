@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Maharani Portfolio</title>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <!-- Typed.js -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <!-- VanillaTilt -->
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.0/dist/vanilla-tilt.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Particle background canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- NAV -->
+  <header class="header">
+    <nav class="nav container">
+      <div class="logo">Maha<span>Portfolio</span></div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div id="hamburger" class="hamburger">☰</div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero container">
+    <div class="hero-left" data-aos="fade-right">
+      <h1 class="name">Hi, I’m <span>Maharani</span></h1>
+      <h2 class="subtitle"><span id="typed"></span></h2>
+      <p class="lead">A passionate Full Stack Developer who loves turning ideas into interactive, user-friendly digital experiences</p>
+      <p>Passionate programmer who loves solving problems and bringing creative ideas to life through code</p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn">See Projects</a>
+        <a href="#contact" class="btn outline">Contact</a>
+      </div>
+      <div class="floating-stats" data-aos="fade-up">
+        <div><strong>3</strong><span>Featured Projects</span></div>
+        <div><strong>5+</strong><span>Technologies</span></div>
+        <div><strong>2025</strong><span>Active</span></div>
+      </div>
+    </div>
+
+    <div class="hero-right" data-aos="fade-left" data-tilt>
+      <div class="photo-card">
+        <div class="photo-frame">
+          <img id="profile-photo" src="maha photo.jpg" alt="Maharani photo" />
+        </div>
+
+        <!-- photo upload control -->
+        <label class="photo-upload">
+        </label>
+
+        <div class="glow-ring"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+<section id="skills" class="section container">
+  <h3 class="section-title" data-aos="fade-up">🧠 Skills</h3>
+  <br/>
+
+  <div class="skills-grid logos">
+    <div class="skill-logo" data-aos="zoom-in">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" />
+      <p>HTML5</p>
+    </div>
+    <br/>
+
+    <div class="skill-logo" data-aos="zoom-in" data-aos-delay="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" />
+      <p>CSS3</p>
+    </div>
+    <br/>
+
+    <div class="skill-logo" data-aos="zoom-in" data-aos-delay="200">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+      <p>JavaScript</p>
+    </div>
+    <br/>
+
+    <div class="skill-logo" data-aos="zoom-in" data-aos-delay="300">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+      <p>React</p>
+    </div>
+    <br/>
+
+    <div class="skill-logo" data-aos="zoom-in" data-aos-delay="600">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" />
+      <p>Spring Boot</p>
+    </div>
+    <br/>
+
+    <div class="skill-logo" data-aos="zoom-in" data-aos-delay="400">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
+      <p>Java</p>
+    </div>
+    <br/>
+
+    <div class="skill-logo" data-aos="zoom-in" data-aos-delay="500">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
+      <p>Python</p>
+    </div>
+    <br/>
+    
+    <div class="skill-logo" data-aos="zoom-in" data-aos-delay="700">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" />
+      <p>MySQL</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section container">
+    <h3 class="section-title" data-aos="fade-up">💼 Projects</h3>
+
+    <div class="projects-grid">
+      <article class="project-card" data-tilt data-aos="flip-left" data-project="p1">
+        <h4>Online Voting System</h4>
+        <p>Blockchain-backed secure voting web application</p>
+        <button class="open-modal" data-target="modal-p1"></button>
+      </article>
+
+      <article class="project-card" data-tilt data-aos="flip-left" data-project="p2">
+        <h4>Blood Donation Management</h4>
+        <p>Donor-hospital matching & inventory tracking</p>
+        <button class="open-modal" data-target="modal-p2"></button>
+      </article>
+
+      <article class="project-card" data-tilt data-aos="flip-left" data-project="p3">
+        <h4>Brain Tumor Detection</h4>
+        <p>MRI-based tumor detection using CNN</p>
+        <button class="open-modal" data-target="modal-p3"></button>
+      </article>
+    </div>
+  </section>
+
+  <!-- Project Modals -->
+  <div class="modal" id="modal-p1">
+    <div class="modal-content">
+      <button class="modal-close">✕</button>
+      <h4>Online Voting System</h4>
+      <p>Full-stack web app with blockchain-inspired ledger, secure authentication, and admin dashboard.</p>
+    </div>
+  </div>
+  <div class="modal" id="modal-p2">
+    <div class="modal-content">
+      <button class="modal-close">✕</button>
+      <h4>Blood Donation Management</h4>
+      <p>React frontend + Spring Boot backend with MySQL — real-time availability and donor matching.</p>
+    </div>
+  </div>
+  <div class="modal" id="modal-p3">
+    <div class="modal-content">
+      <button class="modal-close">✕</button>
+      <h4>Brain Tumor Detection</h4>
+      <p>Deep learning pipeline (CNN) for MRI classification; inference UI for uploading scans and getting predictions.</p>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section container">
+    <h3 class="section-title" data-aos="fade-up">🎓 Education</h3>
+    <div class="edu-cards" data-aos="fade-up" data-aos-delay="100">
+      <div class="edu-card">
+        <h4>M.Tech CSE (5 yrs Integrated Course)</h4>
+        <p>Sri Krishna College of Engineering and Technology (2022 - 2027)</p>
+        <p>Coimbatore, Tamilnadu</p>
+      </div>
+      <div class="edu-card">
+        <h4>Higher Secondary</h4>
+        <p>Govt Higher Secondary School (2017 - 2021)</p>
+        <p>Dharmapuri, Tamilnadu</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section container">
+    <h3 class="section-title" data-aos="fade-up">📞 Contact</h3>
+    <div class="contact-grid" data-aos="fade-up" data-aos-delay="100">
+      <div>
+        <p><strong>Phone:</strong> 8610609372</p>
+        <p><strong>Email:</strong> maharani2004e@gmail.com</p>
+      </div>
+      <div>
+        <p><strong>GitHub:</strong> <a href="https://github.com/maharaniE24" target="_blank">maharaniE24</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/maharani-egambaram-4a2223256/" target="_blank">maharani-egambaram</a></p>
+        <p><strong>Leetcode:</strong> <a href="https://leetcode.com/u/maharani2k4/" target="_blank">leetcode.com/maharani2k4</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container footer">
+    <p>© 2025 | MaharaniEgambaram | All Rights Reserved</p>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
